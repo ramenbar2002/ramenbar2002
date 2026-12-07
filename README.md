@@ -1,10 +1,22 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:123B5D,100:0077B6&height=220&section=header&text=RAMEN%20BAR&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ANDROID%20%7C%20JAVA%20BACKEND%20%7C%20SOFTWARE%20ENGINEERING&descAlignY=58&descSize=15" width="100%" />
+<div align="center">
+ 
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:0B1F3A,70:123B65,100:0077B6&height=240&section=header&animation=fadeIn"
+    width="100%"
+    alt="Abstract blue technology banner"
+  />
+</div>
+
+</div>
 
 # Hey, I'm Ramen Bar! 👋
 
-### Android Developer Intern @ Qusbi Infotech
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=MCA+Graduate+%7C+Jadavpur+University;Android+Developer+Intern+%40+Qusbi+Infotech;DSA+%26+Competitive+Programming+Enthusiast;WBJECA+2024+%7C+Rank+35" alt="Professional Introduction" />
+</p>
 
 *Building mobile experiences. Engineering backend systems. Learning something new every day.*
 
