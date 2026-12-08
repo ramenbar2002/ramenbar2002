@@ -212,21 +212,7 @@ An on-demand home service booking application connecting customers with service 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ramenbar2002&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
 <img width="49%" src="https://streak-stats.demolab.com/?user=ramenbar2002&theme=tokyonight&hide_border=true" />
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramenbar2002&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ramenbar2002&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=4" width="100%" />
 
 </div>
 
