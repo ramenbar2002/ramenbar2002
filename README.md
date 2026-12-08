@@ -30,7 +30,7 @@
   <a href="https://portfolio-and-resume-hub.lovable.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-00A98F?style=for-the-badge&logo=firefox&logoColor=white" />
   </a>
-  <a href="mailto:ramenbar87@gmail.com">
+  <a href="mailto:ramenbar.dev@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
