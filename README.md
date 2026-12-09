@@ -24,7 +24,7 @@
   <a href="https://linkedin.com/in/ramen-bar-008396243">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="https://github.com/ramenbar2002">
+  <a href="https://github.com/ramenbardev">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://portfolio-and-resume-hub.lovable.app/">
